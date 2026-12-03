@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="120" height="120" alt="CrudFeed" src="https://github.com/user-attachments/assets/8b7a41f5-24de-47a4-b90d-b9d9f1a2182d">
+  <img width="120" height="120" alt="MAIN" src="https://github.com/user-attachments/assets/0cfe78a7-d98e-4764-b6fc-bac62d3fcfcb" />
 </p>
 
 <h1 align="center">CrudFeed</h1>
@@ -37,14 +37,17 @@
 
 ## 📦 Modules
 
-| Module | Stack | Status | Access |
-| :--- | :--- | :--- | :--- |
-| **GUI** | Java, JavaFX | [![GUI](https://img.shields.io/badge/IN_DEV-brightgreen?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-GUI) | 🔒 Private |
-| **CLI** | Java | [![CLI](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-CLI) | 🔓 Public |
-| **ANDROID** | Kotlin, Gradle | [![Android](https://img.shields.io/badge/PLANNED-lightgrey?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-ANDROID) | 🔒 Private |
-| **WEB** | Java, HTML5, CSS, JavaScript | [![Web](https://img.shields.io/badge/ON_HOLD-orange?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-WEB) | 🔒 Private |
-| **CORE** | Java, Spring Framework, Hibernate | [![CORE](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-CORE) | 🔓 Public |
-| **SERVER** | Java, Spring Boot | [![Server](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-SERVER) | 🔓 Public |
+| Module | Stack | Status | Updated | Access |
+| :--- | :--- | :--- | :--- | :--- |
+| **GUI** | Java, Maven, JavaFX | [![GUI](https://img.shields.io/badge/IN_DEV-brightgreen?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-GUI) | ![Private](https://img.shields.io/badge/Private-grey?style=for-the-badge&logo=github&logoColor=white) | 🔒 Private |
+| **CLI** | Java, Maven | [![CLI](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-CLI) | [![CLI Updated](https://img.shields.io/github/last-commit/CrudFeed/CrudFeed-CLI?style=for-the-badge&label=&color=2b3137)](https://github.com/CrudFeed/CrudFeed-CLI) | 🔓 Public |
+| **ANDROID** | Kotlin, Gradle | [![Android](https://img.shields.io/badge/PLANNED-lightgrey?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-ANDROID) | ![Private](https://img.shields.io/badge/Private-grey?style=for-the-badge&logo=github&logoColor=white) | 🔒 Private |
+| **WEB** | Java, Maven, HTML5, CSS, JavaScript | [![Web](https://img.shields.io/badge/ON_HOLD-orange?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-WEB) | ![Private](https://img.shields.io/badge/Private-grey?style=for-the-badge&logo=github&logoColor=white) | 🔒 Private |
+| **CORE** | Java, Maven, Spring Framework, Hibernate | [![CORE](https://img.shields.io/badge/ARCHIVE-red?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-CORE) | [![CORE Updated](https://img.shields.io/github/last-commit/CrudFeed/CrudFeed-CORE?style=for-the-badge&label=&color=2b3137)](https://github.com/CrudFeed/CrudFeed-CORE) | 🔓 Public |
+| **DATA** | Java, Maven, Spring Framework, Hibernate | [![DATA](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-DATA) | [![DATA Updated](https://img.shields.io/github/last-commit/CrudFeed/CrudFeed-DATA?style=for-the-badge&label=&color=2b3137)](https://github.com/CrudFeed/CrudFeed-DATA) | 🔓 Public |
+| **LOGIC** | Java, Maven, Spring Framework | [![LOGIC](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-LOGIC) | [![LOGIC Updated](https://img.shields.io/github/last-commit/CrudFeed/CrudFeed-LOGIC?style=for-the-badge&label=&color=2b3137)](https://github.com/CrudFeed/CrudFeed-LOGIC) | 🔓 Public |
+| **PROTOCOL** | Java, Maven | [![PROTOCOL](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-PROTOCOL) | [![PROTOCOL Updated](https://img.shields.io/github/last-commit/CrudFeed/CrudFeed-PROTOCOL?style=for-the-badge&label=&color=2b3137)](https://github.com/CrudFeed/CrudFeed-PROTOCOL) | 🔓 Public |
+| **SERVER** | Java, Maven, Spring Boot | [![SERVER](https://img.shields.io/badge/REVISION-blue?style=for-the-badge&logo=git&logoColor=white)](https://github.com/CrudFeed/CrudFeed-SERVER) | [![SERVER Updated](https://img.shields.io/github/last-commit/CrudFeed/CrudFeed-SERVER?style=for-the-badge&label=&color=2b3137)](https://github.com/CrudFeed/CrudFeed-SERVER) | 🔓 Public |
 
 <br>
 
